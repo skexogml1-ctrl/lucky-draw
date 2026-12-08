@@ -1,0 +1,16 @@
+{
+  // src/*.ts는 import/export 없는 일반 스크립트다. index.html이 dist/*.js를 <script>로 순서대로 불러온다.
+  // ES 모듈로 바꾸면 index.html을 더블클릭(file://)으로 열 때 브라우저가 막는다.
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "rootDir": "src",
+    "outDir": "dist",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "types": []
+  },
+  "include": ["src"]
+}
